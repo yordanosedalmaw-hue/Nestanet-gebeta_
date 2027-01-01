@@ -1236,9 +1236,21 @@ const dishes = [
   "ti": "ቢራ",
   "note": ""
  },
-
  {
-  "id":"shiro-bequanta","cat":"fasting-lunch","meal":"lunch dinner","price":null,"img":"assets/foods/shiro-bequanta.jpg",
+  "id": "yetome combo",
+  "cat": "fasting-lunch",
+  "meal": "lunch",
+  "price": 540,
+  "img": "assets/foods/fasting-combo.jpg",
+  "en": "Beer",
+  "am": "ቢራ",
+  "om": "Beer",
+  "ti": "ቢራ",
+  "note": ""
+ },
+ {
+  "id":"shiro-bequanta", "cat": "fesk-lunch",
+  "meal": "lunch dinner","price":null,"img":"assets/foods/shiro-bequanta.jpg",
   "en":"Shiro with Quanta","am":"ሽሮ በቋንጣ","om":"Shiro with Quanta","ti":"ሽሮ በቋንጣ","note":""
  },
  {
