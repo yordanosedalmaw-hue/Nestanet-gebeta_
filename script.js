@@ -1242,10 +1242,10 @@ const dishes = [
   "meal": "lunch",
   "price": 540,
   "img": "assets/foods/fasting-combo.jpg",
-  "en": "Beer",
-  "am": "ቢራ",
-  "om": "Beer",
-  "ti": "ቢራ",
+  "en": "Fasting combo",
+  "am": "የፆም ኮምቦ",
+  "om": "Sooma koomboo",
+  "ti": "ናይ ጾም ኮምቦ",
   "note": ""
  },
  {
